@@ -51,5 +51,5 @@ python src/7_model_comparison.py
 ---
 
 **🙋‍♂️ Author**: <br>
-Neeraj Kandpal <br>
-LinkedIn : (https://www.linkedin.com/in/neeraj-kandpal/)
+VEDAANSH VISHWAKARMA  <br>
+LinkedIn : https://www.linkedin.com/in/vedaansh-vishwakarma-057a7124b/
