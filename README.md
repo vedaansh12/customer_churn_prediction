@@ -52,9 +52,6 @@ python src/7_model_comparison.py
 
 **🙋‍♂️ Author**: <br>
 <<<<<<< HEAD
-Neeraj Kandpal <br>
-LinkedIn : (https://www.linkedin.com/in/neeraj-kandpal/)
+Vedaansh Vishwakarma <br>
+LinkedIn : (www.linkedin.com/in/vedaansh-vishwakarma-057a7124b)
 =======
-VEDAANSH VISHWAKARMA  <br>
-LinkedIn : https://www.linkedin.com/in/vedaansh-vishwakarma-057a7124b/
->>>>>>> c858db39995ce61aff488f2b6b1e5f997ef407ef
