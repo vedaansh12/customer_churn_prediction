@@ -1,57 +1,92 @@
-# 📊 Customer Churn Prediction using Machine Learning
+# ⚡ ChurnPredictor Pro
 
-This project predicts customer churn in a telecommunications company using supervised machine learning models. We use two powerful algorithms — **Random Forest** and **XGBoost** — and compare their performance based on evaluation metrics like **Accuracy** and **ROC AUC**.
-
----
-
-## 🧠 Problem Statement
-
-Customer churn is a critical problem in the telecom industry. The goal is to identify which customers are likely to leave the service, allowing the company to take necessary actions to retain them.
+A production‑ready **Customer Churn Prediction** web application built with **Streamlit**,  
+**Random Forest** & **XGBoost**, complete with user authentication, interactive model training,  
+and real‑time churn predictions.
 
 ---
 
-## 📌 Dataset
+## 🚀 Features
 
-- **Source**: [Telco Customer Churn Dataset – Kaggle](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
-- Contains information about telecom users: demographics, services used, account details, and churn label.
-
----
-
-## 🚀 Workflow Overview
-
-1. **Data Cleaning & EDA** – Handled missing values and visualized key patterns.
-2. **Feature Engineering** – Encoded categorical variables and scaled numerical ones.
-3. **Model Building** – Built and tuned Random Forest and XGBoost models.
-4. **Evaluation** – Compared models using Accuracy and ROC AUC on test data.
+- 🔐 **User Authentication** – Login / Sign Up system (credentials hashed & stored locally).
+- 📂 **Data Upload** – Replace the default Telco dataset with your own CSV.
+- 📊 **Exploratory Data Analysis** – View data samples, statistics, and EDA plots.
+- ⚙️ **One‑Click Pipeline** – Cleaning → Feature Engineering → Preprocessing → Train/Test Split.
+- 🤖 **Model Training** – Train Random Forest and XGBoost with optional hyperparameter tuning (GridSearchCV).
+- 📈 **Model Comparison** – Interactive ROC curves, confusion matrices, and downloadable PDF reports.
+- 🔮 **Churn Predictions** – Predict single customers via form or batch‑upload a CSV; includes SHAP explanations.
+- 🌙 **Dark‑Mode UI** – Sleek, responsive interface with hamburger navigation and user‑menu for sign‑out.
 
 ---
 
-## 📈 Results
+## 📁 Project Structure
 
-| Model         | Accuracy | ROC AUC |
-|---------------|----------|---------|
-| Random Forest | 0.7939   | 0.8319  |
-| XGBoost       | 0.7967   | 0.8354  |
+Customer-Churn-Prediction/
+├── app.py # Main Streamlit application
+├── requirements.txt # Python dependencies
+├── README.md # Project documentation
+├── .gitignore # Ignored files (venv, generated CSVs, auth config)
+├── data/
+│ └── telco_data.csv # Raw dataset (not tracked after generation)
+├── src/
+│ ├── data_exploration.py
+│ ├── data_cleaning.py
+│ ├── feature_engineering.py
+│ ├── data_preprocessing.py
+│ ├── random_forest.py
+│ ├── train_xgboost.py
+│ ├── model_comparison.py
+│ └── hyperparameter_tuning.py
+└── auth_config.yaml # Local only (ignored by Git)
 
-✅ **Conclusion**: XGBoost performed slightly better based on ROC AUC and was chosen as the final model.
+text
 
 ---
 
-## 💻 How to Run
+## 🛠️ Installation & Running
 
-```bash
-git clone https://github.com/your-username/Customer-Churn-Prediction.git
-cd Customer-Churn-Prediction
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/vedaansh12/customer_churn_prediction.git
+   cd customer_churn_prediction
+Create & activate a virtual environment (recommended)
+
+bash
+python -m venv venv
+venv\Scripts\activate    # Windows
+source venv/bin/activate # macOS/Linux
+Install dependencies
+
+bash
 pip install -r requirements.txt
-python src/1_data_cleaning.py
-...
-python src/7_model_comparison.py
-```
+Place the dataset
 
----
+Download WA_Fn-UseC_-Telco-Customer-Churn.csv from Kaggle.
 
-**🙋‍♂️ Author**: <br>
-<<<<<<< HEAD
-Vedaansh Vishwakarma <br>
-LinkedIn : (www.linkedin.com/in/vedaansh-vishwakarma-057a7124b)
-=======
+Rename it to telco_data.csv and place it in the data/ folder.
+
+Launch the app
+
+bash
+streamlit run app.py
+Login
+
+Default credentials: admin / admin
+
+New users can sign up via the Sign Up tab.
+
+Use the pipeline
+
+Open the hamburger menu → Run Pipeline → Start Pipeline
+
+Then Train Models → Predict Churn.
+
+📊 Models & Performance
+Model	Accuracy	ROC AUC
+Random Forest	0.7939	0.8319
+XGBoost	0.7967	0.8354
+Hyperparameter tuning can further improve these metrics.
+
+👤 Author
+Vedaansh Vishwakarma
+LinkedIn
